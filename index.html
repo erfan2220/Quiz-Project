@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>start quiz</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Start Quiz</h1>
+
+        <form id="start-form" class="card">
+            <div class="field">
+                <label for="amount"> number of questions</label>
+                <select id="amount">
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="5">5</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="difficulty"> difficulty</label>
+                <select id="difficulty">
+                    <option value="">any</option>
+                    <option value="easy">easy</option>
+                    <option value="medium">medium</option>
+                    <option value="hard">hard</option>
+                </select>
+            </div>
+
+
+            <div class="field">
+                <label for="category">Category</label>
+                <select  id="category">
+                    <option value="">all categories</option>
+                </select>
+
+            </div>
+
+
+            <button class="btn" type="submit">Start</button>
+
+        </form>
+
+    </main>
+
+    <script src="./js/start.js"></script>
+</body>
+</html>

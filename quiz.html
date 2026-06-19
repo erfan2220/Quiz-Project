@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="quiz-header card">
+            <div id="progress">question 0 from 0</div>
+            <div id="score">score: 0</div>
+            <div id="timer">15</div>
+        </header>
+
+        <section id="card" class="card">
+            <h2 id="question">...</h2>
+            <ul id="choices" class="choices"></ul>
+            <button id="next" class="btn" disabled> next question</button>
+            <p id="empty" class="error" style="display: none">question not found</p>
+        </section>
+    </main>
+    <script src="./js/quiz.js"></script>
+</body>
+</html>

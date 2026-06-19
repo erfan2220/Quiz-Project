@@ -1,0 +1,58 @@
+:root{ --bg:#0b1324; --card:#2d3c5ded; --text:#e5e7eb; --border:#1f2937; --accent:#22c55e;
+--danger:#ef44444;}
+
+*{padding: 0; margin: 0; box-sizing: border-box;}
+
+body{
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+}
+.container{
+    max-width: 720px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+.card{
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+select,button{
+    font-size: 16px;
+}
+
+select{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background-color: #0b1220;
+    color: var(--text);
+}
+
+.btn{
+    background-color: #2563eb; border: none; color:#fff; padding: 10px 16px; cursor: pointer;border-radius: 10px;
+}
+
+.choices{   list-style: none; margin: 16px 0; padding: 0; display: grid; gap: 10px;}
+.choice{border: solid 1px var(--border); border-radius: 10px; padding: 10px; background: #0b1220; cursor: pointer;}
+.choice.correct{border-color:var(--accent)}
+.choice.wrong{border-color:var(--danger)}
+.choice.disabled{opacity:.7;pointer-events:none}
+
+.quiz-header{display:flex;justify-content:space-between;align-items:center}
+.timer{border:1px solid var(--border);padding:6px 10px;border-radius:10px}
+.error{color:#fca5a5}
+.summary-list{list-style:decimal;padding-inline-start:20px}
+.hint{opacity:.8}
